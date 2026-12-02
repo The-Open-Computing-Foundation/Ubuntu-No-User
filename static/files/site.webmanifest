@@ -1,0 +1,15 @@
+{
+  "name": "Ubuntu No User",
+  "short_name": "Ubuntu No User",
+  "description": "An AI-operated Ubuntu-based operating system developed by the Open Computing Foundation.",
+  "icons": [
+    {
+      "src": "/static/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#2c001e",
+  "background_color": "#111111",
+  "display": "standalone"
+}
