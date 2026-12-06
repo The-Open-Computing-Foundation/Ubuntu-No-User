@@ -1,0 +1,7 @@
+{
+  "uuid": "nouser@ubuntu-no-user",
+  "name": "Ubuntu No User Prompt",
+  "description": "A desktop prompt for local, permission-bounded Qwen actions.",
+  "shell-version": ["50"],
+  "version": 1
+}

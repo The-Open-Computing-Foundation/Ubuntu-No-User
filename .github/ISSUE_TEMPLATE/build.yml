@@ -1,0 +1,24 @@
+name: Build or boot issue
+description: Report a source build, media, firmware or guest startup problem.
+title: "[Build] "
+body:
+  - type: input
+    id: revision
+    attributes:
+      label: Commit or ISO SHA-256
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Test environment
+      description: Include the host architecture, firmware, VM or hardware, and boot menu entry.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed and expected behavior
+      description: Include only redacted logs and test data.
+    validations:
+      required: true

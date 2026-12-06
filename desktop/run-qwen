@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+base=/opt/ubuntu-no-user
+export LD_LIBRARY_PATH="$base/runtime"
+exec "$base/runtime/llama-completion" \
+  --model "$base/Qwen3-0.6B-Q8_0.gguf" --file /dev/stdin \
+  --no-conversation --no-escape --no-display-prompt --simple-io --no-warmup \
+  --ctx-size 1024 --n-gpu-layers 0 --threads 4 --temp 0 --predict 16 \
+  --grammar "$1"

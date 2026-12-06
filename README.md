@@ -1,61 +1,32 @@
 # Ubuntu No User
 
-**A different way to use a computer.**
+Ubuntu No User is a development project for an AI-operated Ubuntu Desktop. The
+owner types a request in a persistent prompt and watches Qwen use applications
+through a visible graphical cursor. The long-term design retains the ordinary
+Ubuntu desktop and an authenticated owner recovery session.
 
-Ubuntu No User is an experimental operating system developed by the [Open Computing Foundation](https://github.com/The-Open-Computing-Foundation).
+The AMD64 live preview runs Ubuntu Desktop 26.04.1 LTS with its ordinary
+graphical applications and bottom screen prompt. A bundled Qwen3-0.6B model runs
+locally and can open Files, Settings, Calculator or Text Editor. The prompt shows
+operation status, an animated pointer indicator, and recent activity. Stop
+cancels work in progress. The preview keeps normal physical input and uses the
+upstream installer. Screen understanding, direct control of applications and
+authenticated recovery are tracked in [REQUIREMENTS.md](REQUIREMENTS.md).
 
-Built on Ubuntu Linux, the project explores a simple idea: what if you did not have to operate your computer yourself?
+To start the custom desktop, boot the preview ISO and select **Try Ubuntu No
+User (live preview)**. Choose **Try Ubuntu** if the Ubuntu welcome screen
+presents that choice. Preview changes are session-local.
 
-Instead of navigating applications, clicking buttons and managing windows, you simply tell your computer what you want to accomplish. An AI assistant, powered by Qwen, takes care of the rest.
+The ISO and model weights are kept on the designated external workspace. See
+[the preview build guide](docs/PREVIEW-BUILD.md) for reproduction and checks.
 
-Your computer becomes the interface. AI becomes the operator.
+## Project references
 
-## The concept
-
-Ubuntu No User retains the familiar graphical Ubuntu desktop while introducing a fundamentally different interaction model.
-
-A persistent prompt replaces the traditional desktop dock, allowing users to communicate directly with their computer.
-
-Behind the interface, Qwen interprets instructions and operates the system through a dedicated computer-use engine. A distinctive on-screen cursor makes its actions visible, allowing users to follow along as applications open, files are managed and tasks are completed.
-
-The intention is to make the entire computer accessible through natural language, without requiring conventional mouse and keyboard interaction.
-
-## Built around Ubuntu
-
-The project uses **Ubuntu 26.10 (Stonking Stingray)** as its intended operating-system foundation, retaining the underlying Linux architecture and GNOME desktop environment.
-
-Rather than creating an entirely new operating system from scratch, Ubuntu No User builds upon existing open-source technology.
-
-## Powered by Qwen
-
-Qwen serves as the central AI system, responsible for understanding instructions, interpreting the desktop and carrying out tasks.
-
-Local inference is a key objective, with an emphasis on privacy, independence and the ability to operate without a permanent internet connection.
-
-## Development
-
-Ubuntu No User is currently in development. Its long-term goal is to deliver a complete, bootable Linux distribution with an integrated AI-operated desktop.
-
-The project is open to technical contributions, experimentation and collaboration.
-
-## Project
-
-**Organisation:** [Open Computing Foundation](https://github.com/The-Open-Computing-Foundation)
-
-**Repository:** [Ubuntu-No-User](https://github.com/The-Open-Computing-Foundation/Ubuntu-No-User)
-
-**Operating system:** Ubuntu 26.10
-
-**Desktop environment:** GNOME
-
-**AI:** Qwen
-
-## Licensing
-
-Ubuntu No User incorporates independently licensed open-source software and AI components. Original project code and third-party components are distributed under their respective licences. See the repository's licensing documentation for details.
-
----
-
-*An operating system where you describe what you want, and the computer does it.*
-
-
+- [Architecture](ARCHITECTURE.md) for the boot, session, observation and input design.
+- [Development](DEVELOPMENT.md) for build, test and workspace conventions.
+- [Qwen integration](docs/QWEN.md) and [model evaluation](docs/MODEL-EVALUATION.md)
+  for model selection and qualification.
+- [Roadmap](ROADMAP.md), [backlog](TASKS.md), [decisions](DECISIONS.md) and
+  [security](SECURITY.md) for delivery and release gates.
+- [Contribution guide](CONTRIBUTING.md) and [agent instructions](AGENTS.md) for
+  project collaboration.

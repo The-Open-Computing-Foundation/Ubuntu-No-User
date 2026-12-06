@@ -1,0 +1,53 @@
+.nouser-dock {
+  background-color: #241f22;
+  color: #ffffff;
+  padding: 5px 14px;
+  spacing: 10px;
+}
+.nouser-dock .nouser-entry {
+  border-radius: 9px;
+  background-color: #3d363a;
+  color: #ffffff;
+  padding: 6px 12px;
+}
+.nouser-dock .nouser-entry StLabel.hint-text {
+  color: #e4dbe0;
+}
+.nouser-dock .nouser-entry:focus {
+  border-color: #e95420;
+}
+.nouser-dock .nouser-button {
+  border-radius: 8px;
+  background-color: #494147;
+  padding: 5px 12px;
+}
+.nouser-dock .nouser-send {
+  background-color: #a93513;
+  font-weight: bold;
+}
+.nouser-dock .nouser-button:hover,
+.nouser-dock .nouser-button:focus {
+  background-color: #6c5a62;
+}
+.nouser-dock .nouser-button:insensitive,
+.nouser-dock .nouser-button:disabled {
+  color: #c1b6bb;
+  background-color: #322c30;
+}
+.nouser-history {
+  background-color: #241f22;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  spacing: 8px;
+}
+.nouser-history StLabel {
+  padding: 5px;
+}
+.nouser-pointer {
+  background-color: #e95420;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  border-radius: 16px;
+  padding: 4px;
+}

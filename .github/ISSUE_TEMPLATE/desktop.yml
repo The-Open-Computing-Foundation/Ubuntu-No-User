@@ -1,0 +1,25 @@
+name: Desktop or operator behavior
+description: Report a prompt, application, input, or local model issue.
+title: "[Desktop] "
+body:
+  - type: input
+    id: requirement
+    attributes:
+      label: Requirement and revision
+      description: Include the requirement ID and affected commit or ISO SHA-256.
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Reproducible scenario
+      description: Use synthetic prompt data and describe the selected session and app.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Results
+      description: Include what you saw, what you expected, and the model or backend revision if applicable.
+    validations:
+      required: true
