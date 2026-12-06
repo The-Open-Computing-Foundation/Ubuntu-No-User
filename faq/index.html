@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FAQ | Ubuntu No User</title>
+  <meta name="description" content="Frequently asked questions about Ubuntu No User, its Ubuntu base, Qwen AI, offline operation, user recovery controls, source code, and release status." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ubuntu No User" />
+  <meta property="og:title" content="FAQ | Ubuntu No User" />
+  <meta property="og:description" content="Frequently asked questions about Ubuntu No User, its Ubuntu base, Qwen AI, offline operation, user recovery controls, source code, and release status." />
+  <link rel="icon" type="image/svg+xml" href="/static/img/favicon.svg" />
+  <link rel="manifest" href="/static/files/site.webmanifest" />
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/ubuntu-variable-latin.woff2" crossorigin />
+  <link rel="stylesheet" href="/static/css/styles.css" />
+  <script src="/static/js/navigation.js" defer></script>
+</head>
+<body class="">
+  <a class="u-off-screen skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="l-sticky-header">
+    <header id="navigation" class="p-navigation">
+      <div class="p-navigation__inner">
+        <a class="p-navigation__brand" href="/">
+          <span class="p-navigation__logo-tag" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 4L19 11L12.5 13L15.5 19.5L12.5 21L9.5 14.5L5 18V4Z" fill="#ffffff"/>
+            </svg>
+          </span>
+          <span class="p-navigation__title">Ubuntu No User</span>
+        </a>
+
+        <button type="button"
+                class="p-navigation__toggle js-nav-toggle"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+          Menu
+        </button>
+
+        <nav id="primary-navigation" class="p-navigation__nav" aria-label="Primary navigation">
+          <ul class="p-navigation__list">
+          <li><a class="p-navigation__link" href="/">Home</a></li>
+          <li><a class="p-navigation__link" href="/about/">About</a></li>
+          <li><a class="p-navigation__link" href="/features/">Features</a></li>
+          <li><a class="p-navigation__link" href="/how-it-works/">How it works</a></li>
+          <li><a class="p-navigation__link" href="/technology/">Technology</a></li>
+          <li><a class="p-navigation__link" href="/security/">Security</a></li>
+          <li><a class="p-navigation__link" href="/development/">Development</a></li>
+          <li><a class="p-navigation__link" href="/faq/" aria-current="page">FAQ</a></li>
+          <li><a class="p-navigation__link" href="/community/">Community</a></li>
+            <li><a class="p-navigation__link" href="/releases/">Releases</a></li>
+          </ul>
+          <div class="p-navigation__external">
+            <a class="p-navigation__ext-link" href="https://github.com/The-Open-Computing-Foundation/Ubuntu-No-User" target="_blank" rel="noopener noreferrer">Source code</a>
+            <a class="p-navigation__ext-link" href="https://github.com/The-Open-Computing-Foundation/Ubuntu-No-User/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <div class="p-status-strip" role="region" aria-label="Project development status">
+      <div class="p-status-strip__inner">
+        <div>
+          <span class="p-status-badge">In development</span>
+          <span style="margin-left: 0.6rem;">Ubuntu No User is an experimental operating-system project by the Open Computing Foundation. No public release is available yet.</span>
+        </div>
+        <a href="https://github.com/The-Open-Computing-Foundation/Ubuntu-No-User/releases" target="_blank" rel="noopener noreferrer" style="color: #ffb094; font-weight: 500;">View GitHub Releases &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+    <section class="p-strip p-section--dark">
+      <div class="u-fixed-width">
+        <p class="p-text--small-caps" style="color: #ffb094;">Questions &amp; Answers</p>
+        <h1 class="p-heading--display">Frequently asked questions</h1>
+        <p class="p-lead" style="color: #d6d6d6;">
+          Clear answers about Ubuntu No User&rsquo;s architecture, Ubuntu foundation, development status, and source code.
+        </p>
+      </div>
+    </section>
+
+    <section class="p-section p-section--paper">
+      <div class="u-fixed-width">
+        <details class="p-faq-item" open>
+          <summary>What is Ubuntu No User?</summary>
+          <div class="p-faq-item__body">
+            <p>
+              Ubuntu No User is an experimental, bootable Linux distribution developed by the Open Computing Foundation. Instead of requiring you to navigate windows, menus, and docks manually, you describe what you want in natural language through a persistent desktop prompt, and an AI assistant named Qwen operates the graphical desktop for you while showing its actions via a visible AI cursor.
+            </p>
+          </div>
+        </details>
+
+        <details class="p-faq-item" open>
+          <summary>Is it based on Ubuntu?</summary>
+          <div class="p-faq-item__body">
+            <p>
+              Yes. Ubuntu No User is based on Ubuntu 26.10 (Stonking Stingray) and uses the GNOME 51 desktop environment, the Linux kernel, systemd, and APT/Debian package management. However, it is an independent project developed by the Open Computing Foundation and is not affiliated with, endorsed by, or supported by Canonical Ltd.
+            </p>
+          </div>
+        </details>
+
+        <details class="p-faq-item" open>
+          <summary>What is Qwen?</summary>
+          <div class="p-faq-item__body">
+            <p>
+              Qwen is the AI model family selected to serve as Ubuntu No User&rsquo;s intelligence layer. Qwen interprets your natural-language instructions, understands the current state of the desktop, plans sequences of operations, and directs the computer-use engine to carry them out.
+            </p>
+          </div>
+        </details>
+
+        <details class="p-faq-item" open>
+          <summary>Can it operate without an internet connection?</summary>
+          <div class="p-faq-item__body">
+            <p>
+              Supporting local AI inference and offline operation is a core design goal of Ubuntu No User. Final local model configurations and hardware requirements remain subject to ongoing development and testing.
+            </p>
+          </div>
+        </details>
+
+        <details class="p-faq-item" open>
+          <summary>Can users still recover control of their computers?</summary>
+          <div class="p-faq-item__body">
+            <p>
+              Yes. User visibility and override are fundamental to the design. Qwen operates through a dedicated, visible AI cursor so you can watch every action in real time, and emergency recovery controls allow you to immediately halt AI operation and take direct control of the keyboard and pointer.
+            </p>
+          </div>
+        </details>
+
+        <details class="p-faq-item" open>
+          <summary>Is it available to download?</summary>
+          <div class="p-faq-item__body">
+            <p>
+              Not yet. Ubuntu No User is currently in active development and is not publicly released or production-ready. When test builds or releases become available, announcements and release assets will be published on the <a href="https://github.com/The-Open-Computing-Foundation/Ubuntu-No-User/releases" target="_blank" rel="noopener noreferrer">GitHub Releases page</a>.
+            </p>
+          </div>
+        </details>
+
+        <details class="p-faq-item" open>
+          <summary>Is the source code open?</summary>
+          <div class="p-faq-item__body">
+            <p>
+              Yes. The project is developed openly in the <a href="https://github.com/The-Open-Computing-Foundation/Ubuntu-No-User" target="_blank" rel="noopener noreferrer">Ubuntu No User GitHub repository</a> under the Open Computing Foundation organisation.
+            </p>
+          </div>
+        </details>
+
+        <details class="p-faq-item" open>
+          <summary>Who develops Ubuntu No User?</summary>
+          <div class="p-faq-item__body">
+            <p>
+              Ubuntu No User is developed by the <a href="https://github.com/The-Open-Computing-Foundation" target="_blank" rel="noopener noreferrer">Open Computing Foundation (OCF)</a>.
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="p-footer">
+    <div class="p-footer__grid">
+      <div>
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+          <span class="p-navigation__logo-tag" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 4L19 11L12.5 13L15.5 19.5L12.5 21L9.5 14.5L5 18V4Z" fill="#ffffff"/>
+            </svg>
+          </span>
+          <strong style="font-size: 1.2rem; font-weight: 450; color: #ffffff;">Ubuntu No User</strong>
+        </div>
+        <p style="color: #d6d6d6; margin-bottom: 0;">An AI-operated Ubuntu-based operating system.</p>
+      </div>
+
+      <div>
+        <h2 class="p-footer__heading">Navigation</h2>
+        <ul class="p-footer__list">
+          <li><a href="/about/">About</a></li>
+          <li><a href="/features/">Features</a></li>
+          <li><a href="/how-it-works/">How it works</a></li>
+          <li><a href="/technology/">Technology</a></li>
+          <li><a href="/security/">Security</a></li>
+          <li><a href="/development/">Development</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/community/">Community</a></li>
+          <li><a href="https://github.com/The-Open-Computing-Foundation/Ubuntu-No-User/releases" target="_blank" rel="noopener noreferrer">Releases</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="p-footer__heading">Project</h2>
+        <ul class="p-footer__list">
+          <li><a href="https://github.com/The-Open-Computing-Foundation/Ubuntu-No-User" target="_blank" rel="noopener noreferrer">GitHub repository</a></li>
+          <li><a href="https://github.com/The-Open-Computing-Foundation/Ubuntu-No-User/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></li>
+          <li><a href="https://github.com/The-Open-Computing-Foundation" target="_blank" rel="noopener noreferrer">Open Computing Foundation</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="p-footer__bottom">
+      <p>Ubuntu No User is an independent project developed by the Open Computing Foundation. It is not affiliated with, endorsed by or officially supported by Canonical Ltd.</p>
+      <p>&copy; Open Computing Foundation. Ubuntu is a registered trademark of Canonical Ltd.</p>
+    </div>
+  </footer>
+</body>
+</html>
